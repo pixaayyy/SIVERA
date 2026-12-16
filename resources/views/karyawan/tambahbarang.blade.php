@@ -132,7 +132,7 @@
 
 <div class="main-content">
     <div class="topbar">
-        <h2>Tambah Barang Rusak</h2>
+        <h2>Tambah Barang Inventaris</h2>
         <div class="topbar-right">
             <div class="date-badge"><i class="fa-regular fa-calendar"></i> {{ \Carbon\Carbon::now()->translatedFormat('l, d M Y') }}</div>
             @include('notifikasi')
@@ -141,7 +141,7 @@
 
     <div class="form-container">
         <div class="form-header">
-            <h3>Form Input Barang Rusak</h3>
+            <h3>Form Input Barang</h3>
             <p>Masukkan detail aset IT ke dalam inventaris gudang.</p>
         </div>
 

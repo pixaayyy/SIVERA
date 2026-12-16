@@ -103,7 +103,7 @@
         <div class="login-container">
             <div class="login-left">
                 <img src="{{ asset('images/logosivera.png') }}" alt="Logo SIVERA" class="img-logo">
-                <p class="teks-sistem">Sistem Informasi Inventaris Barang Rusak</p>
+                <p class="teks-sistem">Sistem Informasi Inventaris Barang</p>
                 <img src="{{ asset('images/coversivera.png') }}" alt="Ilustrasi" class="img-illustration">
             </div>
             <div class="login-right">

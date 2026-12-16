@@ -127,7 +127,7 @@
         <div class="sidebar-brand">
             <img src="{{ asset('images/logosivera.png') }}" alt="Logo SIVERA">
             <br>
-            <span style="font-size: 10px; color: #0077be; font-weight: 600;">Sistem Informasi Inventaris Barang Rusak</span>
+            <span style="font-size: 10px; color: #0077be; font-weight: 600;">Sistem Informasi Inventaris Barang</span>
         </div>
         
         <div class="sidebar-menu">
