@@ -15,11 +15,12 @@ class DataBarangController extends Controller
 
         if ($request->has('search') && $request->search != '') {
             $search = $request->search;
-            $query->where(function($q) use ($search) {
+            $query->where(function ($q) use ($search) {
                 $q->where('nama_barang', 'like', "%{$search}%")
-                  ->orWhere('tipe', 'like', "%{$search}%")
-                  ->orWhere('nomor_asset', 'like', "%{$search}%")
-                  ->orWhere('ex_user', 'like', "%{$search}%"); 
+                    ->orWhere('tipe', 'like', "%{$search}%")
+                    ->orWhere('nomor_asset', 'like', "%{$search}%")
+                    ->orWhere('ex_user', 'like', "%{$search}%")
+                    ->orWhere('departemen', 'like', "%{$search}");
             });
         }
 

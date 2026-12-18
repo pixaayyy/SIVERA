@@ -19,7 +19,8 @@ class DataBarangController extends Controller
                 $q->where('nama_barang', 'like', "%{$search}%")
                   ->orWhere('tipe', 'like', "%{$search}%")
                   ->orWhere('nomor_asset', 'like', "%{$search}%")
-                  ->orWhere('ex_user', 'like', "%{$search}%"); 
+                  ->orWhere('ex_user', 'like', "%{$search}%")
+                  ->orWhere('departemen', 'like',"%{$search}");
             });
         }
 
